@@ -1,0 +1,50 @@
+[
+  {
+    "id": "VEH-001",
+    "name": "Atlas",
+    "registration": "TG 00 XX 1010",
+    "type": "Flatbed",
+    "capacity": 8000,
+    "status": "Active"
+  },
+  {
+    "id": "VEH-002",
+    "name": "Cedar",
+    "registration": "TG 00 XX 1011",
+    "type": "Box truck",
+    "capacity": 4500,
+    "status": "Active"
+  },
+  {
+    "id": "VEH-003",
+    "name": "Swift",
+    "registration": "TG 00 XX 1012",
+    "type": "Mini lorry",
+    "capacity": 1800,
+    "status": "Active"
+  },
+  {
+    "id": "VEH-004",
+    "name": "Falcon",
+    "registration": "TG 00 XX 1013",
+    "type": "Flatbed",
+    "capacity": 8000,
+    "status": "Active"
+  },
+  {
+    "id": "VEH-005",
+    "name": "River",
+    "registration": "TG 00 XX 1014",
+    "type": "Box truck",
+    "capacity": 4500,
+    "status": "Active"
+  },
+  {
+    "id": "VEH-006",
+    "name": "Cobalt",
+    "registration": "TG 00 XX 1015",
+    "type": "Mini lorry",
+    "capacity": 1800,
+    "status": "Maintenance"
+  }
+]

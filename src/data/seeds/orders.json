@@ -1,0 +1,677 @@
+[
+  {
+    "id": "ORD-1001",
+    "customerId": "CUS-001",
+    "driverId": "DRV-001",
+    "vehicleId": "VEH-001",
+    "assignmentId": "ASN-001",
+    "products": [
+      {
+        "productId": "PRD-001",
+        "name": "Industrial Steel Pipes",
+        "image": "pipes",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 500,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-006",
+        "name": "Cotton Bales",
+        "image": "tiles",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 100,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 1, Kukatpally",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.485,
+      "longitude": 78.414,
+      "area": "Kukatpally"
+    },
+    "totalWeight": 600,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "in_transit",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1002",
+    "customerId": "CUS-002",
+    "driverId": "DRV-001",
+    "vehicleId": "VEH-001",
+    "assignmentId": "ASN-001",
+    "products": [
+      {
+        "productId": "PRD-002",
+        "name": "Ceramic Tiles",
+        "image": "tiles",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 240,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-007",
+        "name": "LED Panels",
+        "image": "box",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 48,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 2, HITEC City",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.45,
+      "longitude": 78.38,
+      "area": "HITEC City"
+    },
+    "totalWeight": 288,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "in_transit",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1003",
+    "customerId": "CUS-003",
+    "driverId": "DRV-002",
+    "vehicleId": "VEH-002",
+    "assignmentId": "ASN-002",
+    "products": [
+      {
+        "productId": "PRD-003",
+        "name": "Copper Coils",
+        "image": "box",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 160,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-008",
+        "name": "Solar Panels",
+        "image": "chair",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 32,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 3, Gachibowli",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.44,
+      "longitude": 78.35,
+      "area": "Gachibowli"
+    },
+    "totalWeight": 192,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "arriving",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1004",
+    "customerId": "CUS-004",
+    "driverId": "DRV-003",
+    "vehicleId": "VEH-003",
+    "assignmentId": "ASN-003",
+    "products": [
+      {
+        "productId": "PRD-004",
+        "name": "Office Chairs",
+        "image": "chair",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 300,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-009",
+        "name": "Water Pumps",
+        "image": "pipes",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 60,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 4, Secunderabad",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.44,
+      "longitude": 78.51,
+      "area": "Secunderabad"
+    },
+    "totalWeight": 360,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "assigned",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1005",
+    "customerId": "CUS-005",
+    "driverId": "DRV-003",
+    "vehicleId": "VEH-003",
+    "assignmentId": "ASN-003",
+    "products": [
+      {
+        "productId": "PRD-005",
+        "name": "Plywood Sheets",
+        "image": "pipes",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 200,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-010",
+        "name": "Cement Bags",
+        "image": "tiles",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 40,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 5, Uppal",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.405,
+      "longitude": 78.56,
+      "area": "Uppal"
+    },
+    "totalWeight": 240,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "assigned",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1006",
+    "customerId": "CUS-006",
+    "driverId": null,
+    "vehicleId": null,
+    "assignmentId": null,
+    "products": [
+      {
+        "productId": "PRD-006",
+        "name": "Cotton Bales",
+        "image": "tiles",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 500,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-011",
+        "name": "Rice Sacks",
+        "image": "box",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 100,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 6, Miyapur",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.5,
+      "longitude": 78.36,
+      "area": "Miyapur"
+    },
+    "totalWeight": 600,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "pending",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1007",
+    "customerId": "CUS-007",
+    "driverId": null,
+    "vehicleId": null,
+    "assignmentId": null,
+    "products": [
+      {
+        "productId": "PRD-007",
+        "name": "LED Panels",
+        "image": "box",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 240,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-012",
+        "name": "Machine Bearings",
+        "image": "chair",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 48,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 7, Banjara Hills",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.415,
+      "longitude": 78.44,
+      "area": "Banjara Hills"
+    },
+    "totalWeight": 288,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "ready_for_pickup",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1008",
+    "customerId": "CUS-008",
+    "driverId": null,
+    "vehicleId": null,
+    "assignmentId": null,
+    "products": [
+      {
+        "productId": "PRD-008",
+        "name": "Solar Panels",
+        "image": "chair",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 160,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-013",
+        "name": "Wooden Tables",
+        "image": "pipes",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 32,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 8, Medchal",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.63,
+      "longitude": 78.48,
+      "area": "Medchal"
+    },
+    "totalWeight": 192,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "pending",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1009",
+    "customerId": "CUS-009",
+    "driverId": "DRV-004",
+    "vehicleId": "VEH-004",
+    "assignmentId": "ASN-004",
+    "products": [
+      {
+        "productId": "PRD-009",
+        "name": "Water Pumps",
+        "image": "pipes",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 300,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-014",
+        "name": "Glass Panels",
+        "image": "tiles",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 60,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 9, Warangal",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.97,
+      "longitude": 79.59,
+      "area": "Warangal"
+    },
+    "totalWeight": 360,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2026-12-28",
+    "status": "delivered",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1010",
+    "customerId": "CUS-010",
+    "driverId": "DRV-005",
+    "vehicleId": "VEH-005",
+    "assignmentId": "ASN-005",
+    "products": [
+      {
+        "productId": "PRD-010",
+        "name": "Cement Bags",
+        "image": "tiles",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 200,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-015",
+        "name": "Roofing Sheets",
+        "image": "box",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 40,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 10, Sangareddy",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.62,
+      "longitude": 78.08,
+      "area": "Sangareddy"
+    },
+    "totalWeight": 240,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2026-12-28",
+    "status": "delivered",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1011",
+    "customerId": "CUS-001",
+    "driverId": "DRV-004",
+    "vehicleId": "VEH-004",
+    "assignmentId": "ASN-006",
+    "products": [
+      {
+        "productId": "PRD-011",
+        "name": "Rice Sacks",
+        "image": "box",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 500,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-016",
+        "name": "Paint Cans",
+        "image": "chair",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 100,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 1, Kukatpally",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.485,
+      "longitude": 78.414,
+      "area": "Kukatpally"
+    },
+    "totalWeight": 600,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2026-12-28",
+    "status": "delivered",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1012",
+    "customerId": "CUS-002",
+    "driverId": null,
+    "vehicleId": null,
+    "assignmentId": null,
+    "products": [
+      {
+        "productId": "PRD-012",
+        "name": "Machine Bearings",
+        "image": "chair",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 240,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-017",
+        "name": "Plastic Crates",
+        "image": "pipes",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 48,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 2, HITEC City",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.45,
+      "longitude": 78.38,
+      "area": "HITEC City"
+    },
+    "totalWeight": 288,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2026-12-28",
+    "status": "cancelled",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1013",
+    "customerId": "CUS-003",
+    "driverId": null,
+    "vehicleId": null,
+    "assignmentId": null,
+    "products": [
+      {
+        "productId": "PRD-013",
+        "name": "Wooden Tables",
+        "image": "pipes",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 160,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-018",
+        "name": "Air Filters",
+        "image": "tiles",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 32,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 3, Gachibowli",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.44,
+      "longitude": 78.35,
+      "area": "Gachibowli"
+    },
+    "totalWeight": 192,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "pending",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1014",
+    "customerId": "CUS-004",
+    "driverId": "DRV-005",
+    "vehicleId": "VEH-005",
+    "assignmentId": "ASN-007",
+    "products": [
+      {
+        "productId": "PRD-014",
+        "name": "Glass Panels",
+        "image": "tiles",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 300,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-019",
+        "name": "Electric Motors",
+        "image": "box",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 60,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 4, Secunderabad",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.44,
+      "longitude": 78.51,
+      "area": "Secunderabad"
+    },
+    "totalWeight": 360,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2026-12-28",
+    "status": "delivered",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ORD-1015",
+    "customerId": "CUS-005",
+    "driverId": null,
+    "vehicleId": null,
+    "assignmentId": null,
+    "products": [
+      {
+        "productId": "PRD-015",
+        "name": "Roofing Sheets",
+        "image": "box",
+        "unit": "pieces",
+        "quantity": 20,
+        "weightKg": 200,
+        "packages": 20
+      },
+      {
+        "productId": "PRD-020",
+        "name": "Cable Rolls",
+        "image": "chair",
+        "unit": "pieces",
+        "quantity": 4,
+        "weightKg": 40,
+        "packages": 4
+      }
+    ],
+    "instructions": "Call the receiving desk on arrival.",
+    "pickupAddress": "Warehouse 8, Jeedimetla, Hyderabad",
+    "deliveryAddress": "Plot 5, Uppal",
+    "pickup": {
+      "latitude": 17.52,
+      "longitude": 78.448
+    },
+    "destination": {
+      "latitude": 17.405,
+      "longitude": 78.56,
+      "area": "Uppal"
+    },
+    "totalWeight": 240,
+    "totalPackages": 24,
+    "expectedDeliveryDate": "2027-01-05",
+    "status": "ready_for_pickup",
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  }
+]

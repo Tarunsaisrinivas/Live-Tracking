@@ -39,3 +39,12 @@ Docs: https://docs.expo.dev/eas/index.md
 - If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
 - Expo Go only includes its bundled native modules. After adding a library with native code, the app needs a development build: `npx expo run:ios|android` locally, or `eas build --profile development`.
 - Prefer recommended Expo modules over third-party libraries, and check your available skills before adding dependencies. Docs: https://docs.expo.dev/versions/latest/index.md
+
+## Fleetline architecture
+
+- Target Android and iOS with SDK 58, strict TypeScript and npm. Run npm test, npx expo lint and npx tsc --noEmit before handing off. Keep native generation in app.json and app.config.js.
+- Keep routes in src/app. Use protected role stacks and the shared tab layout. Use src/features for screens, src/components for themed primitives and native maps. Scope every customer or driver order query with visibleOrders before selecting by ID.
+- Keep Zod schemas in src/data/model.ts. When changing a schema, update the bundled seed and account for existing writable records. Use save from src/stores/app.ts for writes and src/data/dispatch.ts for business rules. Keep assignments, history and availability in a single transaction.
+- Use src/services/tracking.ts for foreground GPS, demo sampling and cleanup. Never start tracking on mount. Only an explicit driver action starts a subscription. Keep demo labels and the stale warning visible. Keep location history bounded.
+- Use fictional data only. The session identifies a demo account. The JSON store is local to a single installation. Keep map keys out of source control.
+- Run workflow.test.cjs through npm test. It uses a temporary folder, mock native services and a controlled timer. Follow the native verification steps in README.md for map rendering, location permissions and device lifecycle behavior.

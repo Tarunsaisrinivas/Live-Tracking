@@ -1,0 +1,81 @@
+[
+  {
+    "id": "ASN-001",
+    "driverId": "DRV-001",
+    "vehicleId": "VEH-001",
+    "orderIds": [
+      "ORD-1001",
+      "ORD-1002"
+    ],
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "startedAt": "2026-12-28T08:00:00.000Z",
+    "endedAt": null
+  },
+  {
+    "id": "ASN-002",
+    "driverId": "DRV-002",
+    "vehicleId": "VEH-002",
+    "orderIds": [
+      "ORD-1003"
+    ],
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "startedAt": "2026-12-28T08:00:00.000Z",
+    "endedAt": null
+  },
+  {
+    "id": "ASN-003",
+    "driverId": "DRV-003",
+    "vehicleId": "VEH-003",
+    "orderIds": [
+      "ORD-1004",
+      "ORD-1005"
+    ],
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "startedAt": null,
+    "endedAt": null
+  },
+  {
+    "id": "ASN-004",
+    "driverId": "DRV-004",
+    "vehicleId": "VEH-004",
+    "orderIds": [
+      "ORD-1009"
+    ],
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "startedAt": "2026-12-28T08:00:00.000Z",
+    "endedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ASN-005",
+    "driverId": "DRV-005",
+    "vehicleId": "VEH-005",
+    "orderIds": [
+      "ORD-1010"
+    ],
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "startedAt": "2026-12-28T08:00:00.000Z",
+    "endedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ASN-006",
+    "driverId": "DRV-004",
+    "vehicleId": "VEH-004",
+    "orderIds": [
+      "ORD-1011"
+    ],
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "startedAt": "2026-12-28T08:00:00.000Z",
+    "endedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "ASN-007",
+    "driverId": "DRV-005",
+    "vehicleId": "VEH-005",
+    "orderIds": [
+      "ORD-1014"
+    ],
+    "createdAt": "2026-12-28T08:00:00.000Z",
+    "startedAt": "2026-12-28T08:00:00.000Z",
+    "endedAt": "2026-12-28T08:00:00.000Z"
+  }
+]

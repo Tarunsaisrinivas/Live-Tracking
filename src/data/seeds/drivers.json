@@ -1,0 +1,56 @@
+[
+  {
+    "id": "DRV-001",
+    "name": "Arjun Reddy",
+    "email": "driver1@example.com",
+    "mobile": "0000002000",
+    "avatar": "AR",
+    "vehicleId": "VEH-001",
+    "availability": "On trip"
+  },
+  {
+    "id": "DRV-002",
+    "name": "Sana Ali",
+    "email": "driver2@example.com",
+    "mobile": "0000002001",
+    "avatar": "SA",
+    "vehicleId": "VEH-002",
+    "availability": "On trip"
+  },
+  {
+    "id": "DRV-003",
+    "name": "Vijay Kumar",
+    "email": "driver3@example.com",
+    "mobile": "0000002002",
+    "avatar": "VK",
+    "vehicleId": "VEH-003",
+    "availability": "Assigned"
+  },
+  {
+    "id": "DRV-004",
+    "name": "Kiran Rao",
+    "email": "driver4@example.com",
+    "mobile": "0000002003",
+    "avatar": "KR",
+    "vehicleId": "VEH-004",
+    "availability": "Available"
+  },
+  {
+    "id": "DRV-005",
+    "name": "Ajay Singh",
+    "email": "driver5@example.com",
+    "mobile": "0000002004",
+    "avatar": "AS",
+    "vehicleId": "VEH-005",
+    "availability": "Available"
+  },
+  {
+    "id": "DRV-006",
+    "name": "Ravi Teja",
+    "email": "driver6@example.com",
+    "mobile": "0000002005",
+    "avatar": "RT",
+    "vehicleId": "VEH-006",
+    "availability": "Offline"
+  }
+]
